@@ -1,0 +1,19 @@
+node_modules/
+
+# Credenciales y Variables sensibles
+.env
+.env.*
+*.env
+credentials.json
+*.pem
+*.key
+
+# Archivos de estado y temporales locales
+state.json
+temp/
+videos/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/

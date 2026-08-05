@@ -1,0 +1,25 @@
+{
+  "name": "buffer-uploader",
+  "version": "2.0.0",
+  "description": "Automated video scheduler — scans a local folder, uploads to Cloudinary, and schedules posts via the Buffer API.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "status": "node -e \"const s = require('./src/state'); console.table(s.getSummary()); const e = s.getByStatus('error'); if(e.length) { console.log('\\nErrors:'); e.forEach(v => console.log(' -', v.filename, '|', v.error)); }\""
+  },
+  "keywords": [
+    "buffer",
+    "cloudinary",
+    "automation",
+    "video",
+    "scheduler"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.19.0",
+    "cloudinary": "^2.10.0",
+    "dotenv": "^17.4.2",
+    "googleapis": "^174.0.0"
+  }
+}
